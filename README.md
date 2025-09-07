@@ -370,7 +370,7 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 
 ## 🆘 Support
 
-📧 Email: [your-email@example.com]  
+📧 Email: [ihteshamjahangir21@gmail.com]  
 🐛 Issues: GitHub Issues  
 💬 Discussions: GitHub Discussions  
 
